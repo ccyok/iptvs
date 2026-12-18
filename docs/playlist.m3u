@@ -161,7 +161,7 @@ http://39.134.115.163:8080/PLTV/88888910/224/3221225727/index.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://live.fanmingming.cn/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",黑龙江卫视
 http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8
 #EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn" tvg-name="BRTVKakuChildrensChannel.cn" tvg-logo="https://i.imgur.com/t8X4wPZ.png" group-title="地方频道",BRTV 卡酷少儿
-http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
+http://221.120.140.115:8000/play/a01f
 #EXTINF:-1 tvg-id="ChinaenVivo.cn" tvg-name="ChinaenVivo.cn" tvg-logo="https://i.imgur.com/xN3thUv.png" group-title="地方频道",China en Vivo
 https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
 #EXTINF:-1 tvg-id="ChineMerveille.cn" tvg-name="ChineMerveille.cn" tvg-logo="https://i.imgur.com/FlbLRC4.png" group-title="地方频道",Chine Merveille
@@ -445,7 +445,7 @@ https://brightstar-chinese-pull-secure.akamaized.net/brightstarchinese/stream.m3
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="LoveNature.ca" tvg-logo="https://live.fanmingming.cn/tv/LoveNature.png" group-title="海外频道",Love Nature
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="LoveNature.ca" tvg-logo="https://live.fanmingming.cn/tv/LoveNature.png" group-title="海外频道",Love Nature
-https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
+https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
 #EXTINF:-1 tvg-id="LuxeTV.lu" tvg-name="LuxeTV.lu" tvg-logo="https://i.imgur.com/24ehonx.png" group-title="海外频道",Luxe TV
 http://103.154.3.101:5001/live/1736.m3u8
 #EXTINF:-1 tvg-id="Okey.my" tvg-name="Okey.my" tvg-logo="https://i.imgur.com/V2jREQ5.png" group-title="海外频道",Okey
